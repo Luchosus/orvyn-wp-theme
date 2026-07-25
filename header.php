@@ -8,7 +8,7 @@
 <body <?php body_class(); ?>>
 
 <header class="orvyn-header">
-    <div class="container">
+    <div class="container header-flex">
         <div class="logo">ORVYN</div>
         <nav>
             <?php wp_nav_menu(['theme_location' => 'header-menu']); ?>
